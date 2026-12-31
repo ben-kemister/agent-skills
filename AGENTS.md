@@ -53,3 +53,12 @@ Do not bloat SKILL.md with content that belongs in `references/`.
 
 ### Sanitizing Sensitive URLs
 - Replace all references to internal hostnames, domains, or URLs (e.g. `*.duckdns.org`, Gogs/self-hosted URLs) with generic placeholder domains like `example.com` before sharing code publicly.
+
+## README Skills Index
+
+The root `README.md` has a "Skills" section that indexes every skill in the repository with a link and a one-line description. Keep it in sync with the `skills/` directory whenever skills are added, updated, or removed:
+
+- Update the "Skills" section of `README.md` when a skill is created, renamed, or deleted.
+- Add a new entry for each new skill, alphabetically ordered, linking to `skills/<name>` with a one-line description derived from the skill's purpose.
+- Remove entries for deleted skills and update descriptions that no longer match the skill's current behavior.
+- Verify that every directory in `skills/` appears in the "Skills" section before committing changes.

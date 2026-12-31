@@ -1,8 +1,8 @@
 {
   "skills": {
     "opencode-skill-creator": {
-      "commit": "dc732a488dca8bdb507cfcee79d5a8b9987fec8e",
-      "computedHash": "449da27a18d88ca2d777e8fd7b0d280d77b49643a34436fa8eed3c2aea31d721",
+      "commit": "f165888bb5fac17b75657d653507576b4c087c52",
+      "computedHash": "7dd82c8e3f68d1337b3e7339c7a078bccab94524b39a4e523ce70372a61acb9e",
       "skillPath": "opencode-skill-creator/SKILL.md",
       "source": "antongulin/opencode-skill-creator",
       "sourceType": "github"
