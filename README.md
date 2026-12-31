@@ -1,18 +1,25 @@
 K8s Agent Skills
 ---
 
-My personalized repository of Kubernetes AI (OpenCode) agent skills.
+My personalized repository of Kubernetes (OpenCode) agent skills.
 
 ## Skills
+
+This repository contains the following agent skills:
 
 * [argocd-gitops](skills/argocd-gitops) - ArgoCD GitOps deployments
 * [kubernetes-specialist](skills/kubernetes-specialist) - Kubernetes fundamentals
 * [kustomize](skills/kustomize) - Customize Kubernetes resource manifests without templating using Kustomize
 
 
-## Installing selected Skills
+## Installing Skills
+
+### Installing selected Skills
 
 ```shell
+npx skills add https://github.com/ben-kemister/k8s-agent-skills.git --skill <SKILL_NAME> --agent opencode
+
+# For example to install the 'argocd-gitops' skill use
 npx skills add https://github.com/ben-kemister/k8s-agent-skills.git --skill argocd-gitops --agent opencode
 ```
 
@@ -24,6 +31,15 @@ npx skills add https://github.com/ben-kemister/k8s-agent-skills.git --skill argo
 npx skills add https://github.com/ben-kemister/k8s-agent-skills.git --global --agent opencode
 ```
 
+## Updating Skills
+
+```shell
+# Update all skills in the project
+npx skills update -p
+
+# Update all global skills
+npx skills update -g
+```
 
 ## Removing a Skill
 
@@ -33,7 +49,7 @@ npx skills remove
 ```
 
 ```shell
-skills rm --global argocd-gitops
+skills rm --global <NAME_OF_SKILL>
 ```
 
 ## Original Sources
