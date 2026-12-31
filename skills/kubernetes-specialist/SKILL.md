@@ -86,10 +86,10 @@ Good descriptions name the resource type and its purpose; avoid generic fluff li
 
 | Kind | Description |
 |------|-------------|
-| Deployment | "`my-api` — stateless web API handling image processing" |
-| Service | "`my-api` ClusterIP service exposing port 8080 for the my-api Deployment" |
-| NetworkPolicy | "`deny-all-except-lan` — blocks all ingress except LAN and kube-system" |
-| Ingress | "`web-external` — routes `app.example.com` to frontend on TLS termination" |
+| Deployment | "`my-api` - stateless web API handling image processing" |
+| Service | "`my-api` - ClusterIP service exposing port 8080 for the my-api Deployment" |
+| NetworkPolicy | "`deny-all-except-lan` - blocks all ingress except LAN and kube-system" |
+| Ingress | "`web-external` - routes `app.example.com` to frontend on TLS termination" |
 | PVC | "`data-volume` — 10 Gi block-storage volume for the database StatefulSet" |
 
 ## Common YAML Patterns

@@ -34,7 +34,7 @@ summary of **what the resource does**. ...
 
 | Kind | Description |
 |------|-------------|
-| Deployment | "`my-api` — stateless web API handling image processing" |
+| Deployment | "`my-api` - stateless web API handling image processing" |
 ```
 
 ### Progressive Disclosure
