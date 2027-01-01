@@ -8,6 +8,7 @@ My personalized repository of Kubernetes (OpenCode) agent skills.
 This repository contains the following agent skills:
 
 * [argocd-gitops](skills/argocd-gitops) - ArgoCD GitOps deployments
+* [dashy](skills/dashy) — Configure and maintain the Dashy self-hosted dashboard: YAML config (pages, sections, items, widgets, icons, status checks) and Kubernetes deployment with Kustomize
 * [external-secrets](skills/external-secrets) - Sync Kubernetes Secrets from external secret providers (Vault, AWS, GCP, Azure, Bitwarden)
 * [kubernetes-specialist](skills/kubernetes-specialist) - Kubernetes fundamentals
 * [kustomize](skills/kustomize) - Customize Kubernetes resource manifests without templating using Kustomize
