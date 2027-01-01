@@ -4,6 +4,15 @@ Guidance for AI agents working in this repository.
 
 ## Skill Structure
 
+### YAML Frontmatter
+
+Every `SKILL.md` starts with YAML frontmatter containing `name` and `description`; both are required because skills missing either field fail to install via `npx skills`.
+
+| Field | Rule |
+|-------|------|
+| `name` | Lowercase kebab-case, matching the skill's directory name. |
+| `description` | The primary mechanism for triggering the skill — state **what** it does *and* **when** to use it (specific phrases, file types, contexts). |
+
 ### Constraint Lists (MUST DO / MUST NOT DO)
 - Each bullet must be a **single concise line** — no nested examples, no YAML blocks, no multi-sentence explanations.
 - A constraint is an actionable rule ("Use secrets for sensitive data"), not a tutorial.
@@ -53,6 +62,12 @@ Do not bloat SKILL.md with content that belongs in `references/`.
 
 ### Sanitizing Sensitive URLs
 - Replace all references to internal hostnames, domains, or URLs (e.g. `*.duckdns.org`, Gogs/self-hosted URLs) with generic placeholder domains like `example.com` before sharing code publicly.
+
+## Creating New Skills
+
+- Place new skills in `skills/<skill-name>/SKILL.md`; this is the standard discovery directory for the `npx skills` CLI, and skills install as `--skill <skill-name>`.
+- Follow the `opencode-skill-creator` skill installed at `.agents/skills/opencode-skill-creator/` for the full authoring, evaluation, and optimization workflow.
+- Keep one skill per directory; don't mix unrelated guidance into a single SKILL.md.
 
 ## README Skills Index
 
