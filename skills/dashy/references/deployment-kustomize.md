@@ -1,6 +1,6 @@
 # Dashy on Kubernetes with Kustomize
 
-A single-level Kustomize directory holds the plain manifests and wraps each Dashy config file in its own ConfigMap. Apply manually with `kubectl apply -k .`, or let GitOps (e.g. Argo CD) sync it. For general Kubernetes/Kustomize guidance beyond this pattern, consult the `kubernetes-specialist` and `kustomize` skills (https://github.com/ben-kemister/k8s-agent-skills.git).
+A single-level Kustomize directory holds the plain manifests and wraps each Dashy config file in its own ConfigMap. Apply manually with `kubectl apply -k .`, or let GitOps (e.g. Argo CD) sync it. For general Kubernetes/Kustomize guidance beyond this pattern, consult the `kubernetes-specialist` and `kustomize` skills (https://github.com/ben-kemister/agent-skills.git).
 
 All examples below are sanitised — substitute your own hosts, registry and secrets.
 

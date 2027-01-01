@@ -43,7 +43,7 @@ The reference pattern is a **single-level Kustomize directory**: a `kustomizatio
 - The image tag is pinned in the Deployment manifest (often via an internal registry proxy). Upgrades = bump that one tag; check https://dashy.to/updates for releases.
 - **Exposing Dashy off-cluster varies by platform.** An Ingress is the common default, but a cluster may instead use an OpenShift `Route`, Gateway API `HTTPRoute`, or a LoadBalancer/NodePort Service. Adapt the exposure resource to whatever the target cluster provides — see `references/deployment-kustomize.md`.
 - **Don't assume cert-manager is installed.** Certificate automation (e.g. `cert-manager.io/cluster-issuer` annotations) only works where cert-manager (or an equivalent) exists; otherwise TLS is terminated by the platform, an upstream load balancer, or provisioned manually. Verify before adding cert-specific annotations.
-- For deeper Kubernetes or Kustomize guidance — workload hardening, resource limits, RBAC, NetworkPolicy patterns, Kustomize fundamentals — consult the **`kubernetes-specialist`** and **`kustomize`** skills (from https://github.com/ben-kemister/k8s-agent-skills.git) when they are installed in the environment.
+- For deeper Kubernetes or Kustomize guidance — workload hardening, resource limits, RBAC, NetworkPolicy patterns, Kustomize fundamentals — consult the **`kubernetes-specialist`** and **`kustomize`** skills (from https://github.com/ben-kemister/agent-skills.git) when they are installed in the environment.
 
 ## Safe editing workflow
 
@@ -107,7 +107,7 @@ Read on demand — don't load everything upfront:
 - `references/config-schema.md` — condensed field tables for every config level (pageInfo, appConfig, sections, items, displayData, widgets wrapper)
 - `references/icons.md` — icon sources, favicon APIs, local icons
 - `references/deployment-kustomize.md` — the single-level Kustomize layout, four-point wiring checklist, off-cluster exposure options, image upgrades, verification and troubleshooting
-- **`kubernetes-specialist`** and **`kustomize`** skills (https://github.com/ben-kemister/k8s-agent-skills.git) — deeper Kubernetes/Kustomize deployment guidance; load them when the task goes beyond Dashy-specific config
+- **`kubernetes-specialist`** and **`kustomize`** skills (https://github.com/ben-kemister/agent-skills.git) — deeper Kubernetes/Kustomize deployment guidance; load them when the task goes beyond Dashy-specific config
 
 Official docs (authoritative, always freshest):
 
